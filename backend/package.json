@@ -1,0 +1,22 @@
+{
+  "name": "student-management-api",
+  "version": "1.0.0",
+  "description": "REST API to register, retrieve, update and delete students (Node.js, Express.js, MySQL)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node scripts/initDb.js",
+    "db:seed": "node scripts/seed.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}
